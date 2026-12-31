@@ -6,10 +6,7 @@ A gaming top-up storefront: browse 14 games, pick a package, enter a player ID, 
 
 Open `pages/index.html` in a browser, or serve the folder:
 
-```bash
-python3 -m http.server 8000
-# then visit http://localhost:8000/pages/
-```
+
 
 ## Structure
 
