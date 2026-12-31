@@ -4,16 +4,14 @@ A gaming top-up storefront: browse 14 games, pick a package, enter a player ID, 
 
 ## Run it
 
-Open `pages/index.html` in a browser, or serve the folder:
-
-
+Open `index.html` in a browser.
 
 ## Structure
 
 ```
 refillane/
+  index.html       store home
   pages/
-    index.html     store home
     games.html     catalog of 14 games
     top-up.html    Valorant top-up
     cart.html      shopping cart

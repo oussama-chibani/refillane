@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&amp;family=Russo+One&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -23,23 +23,23 @@
       </a>
       <nav class="order-3 flex w-full flex-wrap gap-1 sm:order-2 sm:w-auto sm:flex-1 sm:justify-center" aria-label="Main navigation">
         <a class="nav-link" href="index.html" aria-current="page">Home</a>
-        <a class="nav-link" href="games.html">Games</a>
-        <a class="nav-link" href="top-up.html">Top-Up</a>
+        <a class="nav-link" href="pages/games.html">Games</a>
+        <a class="nav-link" href="pages/top-up.html">Top-Up</a>
         <a class="nav-link" href="index.html#faq">Support</a>
       </nav>
-      <a href="cart.html" class="btn-orange order-2 ml-auto !min-h-11 !px-4 !py-2 sm:order-3 sm:ml-0" aria-label="Shopping cart, 2 items">
+      <a href="pages/cart.html" class="btn-orange order-2 ml-auto !min-h-11 !px-4 !py-2 sm:order-3 sm:ml-0" aria-label="Shopping cart, 2 items">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg> Cart <span class="badge-count">2</span>
       </a>
     </div>
   </header>
   <main id="main">
     <section class="relative overflow-hidden bg-navy-deep text-white">
-      <img src="../images/hero.jpg" alt="Fortnite characters in front of a giant Fortnite sign" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover object-right opacity-80">
+      <img src="images/hero.jpg" alt="Fortnite characters in front of a giant Fortnite sign" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover object-right opacity-80">
       <div class="absolute inset-0 bg-gradient-to-r from-navy-deep via-navy-deep/85 to-navy-deep/25" aria-hidden="true"></div>
       <div class="container-site relative py-16 sm:py-24">
         <h1 class="max-w-2xl text-4xl leading-tight sm:text-6xl">Refill your game.<br>Back in the match <span class="text-flame">in minutes.</span></h1>
         <p class="mt-4 max-w-xl text-lg text-cream/90">Top up 14 games with just your player ID.</p>
-        <div class="mt-7"><form action="games.html" method="get" class="flex max-w-xl flex-col gap-3 sm:flex-row" role="search">
+        <div class="mt-7"><form action="pages/games.html" method="get" class="flex max-w-xl flex-col gap-3 sm:flex-row" role="search">
           <label class="sr-only" for="hero-search">Search games</label>
           <span class="search-field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
             <input id="hero-search" name="q" type="search" placeholder="Search a game, e.g. Valorant">
@@ -47,10 +47,10 @@
           <button class="btn-orange" type="submit">Find my game</button>
         </form></div>
         <ul class="mt-5 flex flex-wrap gap-2" aria-label="Popular games">
-          <li><a class="quick-chip" href="top-up.html">Free Fire</a></li>
-          <li><a class="quick-chip" href="top-up.html">PUBG Mobile</a></li>
-          <li><a class="quick-chip" href="top-up.html">Valorant</a></li>
-          <li><a class="quick-chip" href="top-up.html">Fortnite</a></li>
+          <li><a class="quick-chip" href="pages/top-up.html">Free Fire</a></li>
+          <li><a class="quick-chip" href="pages/top-up.html">PUBG Mobile</a></li>
+          <li><a class="quick-chip" href="pages/top-up.html">Valorant</a></li>
+          <li><a class="quick-chip" href="pages/top-up.html">Fortnite</a></li>
         </ul>
       </div>
     </section>
@@ -67,11 +67,11 @@
       <div class="container-site">
         <div class="flex flex-wrap items-end justify-between gap-4">
           <h2 class="section-title">Popular games</h2>
-          <a class="btn-ghost" href="games.html">All 14 games <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn-ghost" href="pages/games.html">All 14 games <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
         <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        <a class="game-card" id="free-fire" href="top-up.html" aria-label="Top up Free Fire Diamonds">
-          <span class="game-card-media"><img src="../images/free-fire.jpg" alt="Free Fire key art" width="800" height="500" loading="lazy"><span class="card-badge">+20% bonus</span></span>
+        <a class="game-card" id="free-fire" href="pages/top-up.html" aria-label="Top up Free Fire Diamonds">
+          <span class="game-card-media"><img src="images/free-fire.jpg" alt="Free Fire key art" width="800" height="500" loading="lazy"><span class="card-badge">+20% bonus</span></span>
           <span class="game-card-body">
             <span class="font-display text-lg">Free Fire</span>
             <span class="flex items-baseline justify-between gap-2">
@@ -81,8 +81,8 @@
             <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </span>
         </a>
-        <a class="game-card" id="pubg-mobile" href="top-up.html" aria-label="Top up PUBG Mobile UC">
-          <span class="game-card-media"><img src="../images/pubg-mobile.jpg" alt="PUBG Mobile key art" width="800" height="500" loading="lazy"></span>
+        <a class="game-card" id="pubg-mobile" href="pages/top-up.html" aria-label="Top up PUBG Mobile UC">
+          <span class="game-card-media"><img src="images/pubg-mobile.jpg" alt="PUBG Mobile key art" width="800" height="500" loading="lazy"></span>
           <span class="game-card-body">
             <span class="font-display text-lg">PUBG Mobile</span>
             <span class="flex items-baseline justify-between gap-2">
@@ -92,8 +92,8 @@
             <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </span>
         </a>
-        <a class="game-card" id="mobile-legends" href="top-up.html" aria-label="Top up Mobile Legends Diamonds">
-          <span class="game-card-media"><img src="../images/mobile-legends.jpg" alt="Mobile Legends key art" width="800" height="500" loading="lazy"></span>
+        <a class="game-card" id="mobile-legends" href="pages/top-up.html" aria-label="Top up Mobile Legends Diamonds">
+          <span class="game-card-media"><img src="images/mobile-legends.jpg" alt="Mobile Legends key art" width="800" height="500" loading="lazy"></span>
           <span class="game-card-body">
             <span class="font-display text-lg">Mobile Legends</span>
             <span class="flex items-baseline justify-between gap-2">
@@ -103,8 +103,8 @@
             <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </span>
         </a>
-        <a class="game-card" id="genshin-impact" href="top-up.html" aria-label="Top up Genshin Impact Genesis Crystals">
-          <span class="game-card-media"><img src="../images/genshin-impact.jpg" alt="Genshin Impact key art" width="800" height="500" loading="lazy"></span>
+        <a class="game-card" id="genshin-impact" href="pages/top-up.html" aria-label="Top up Genshin Impact Genesis Crystals">
+          <span class="game-card-media"><img src="images/genshin-impact.jpg" alt="Genshin Impact key art" width="800" height="500" loading="lazy"></span>
           <span class="game-card-body">
             <span class="font-display text-lg">Genshin Impact</span>
             <span class="flex items-baseline justify-between gap-2">
@@ -114,8 +114,8 @@
             <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </span>
         </a>
-        <a class="game-card" id="valorant" href="top-up.html" aria-label="Top up Valorant VP">
-          <span class="game-card-media"><img src="../images/valorant.jpg" alt="Valorant key art" width="800" height="500" loading="lazy"><span class="card-badge">Hot</span></span>
+        <a class="game-card" id="valorant" href="pages/top-up.html" aria-label="Top up Valorant VP">
+          <span class="game-card-media"><img src="images/valorant.jpg" alt="Valorant key art" width="800" height="500" loading="lazy"><span class="card-badge">Hot</span></span>
           <span class="game-card-body">
             <span class="font-display text-lg">Valorant</span>
             <span class="flex items-baseline justify-between gap-2">
@@ -125,8 +125,8 @@
             <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </span>
         </a>
-        <a class="game-card" id="league-of-legends" href="top-up.html" aria-label="Top up League of Legends RP">
-          <span class="game-card-media"><img src="../images/league-of-legends.jpg" alt="League of Legends key art" width="800" height="500" loading="lazy"></span>
+        <a class="game-card" id="league-of-legends" href="pages/top-up.html" aria-label="Top up League of Legends RP">
+          <span class="game-card-media"><img src="images/league-of-legends.jpg" alt="League of Legends key art" width="800" height="500" loading="lazy"></span>
           <span class="game-card-body">
             <span class="font-display text-lg">League of Legends</span>
             <span class="flex items-baseline justify-between gap-2">
@@ -136,8 +136,8 @@
             <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </span>
         </a>
-        <a class="game-card" id="roblox" href="top-up.html" aria-label="Top up Roblox Robux">
-          <span class="game-card-media"><img src="../images/roblox.jpg" alt="Roblox key art" width="800" height="500" loading="lazy"></span>
+        <a class="game-card" id="roblox" href="pages/top-up.html" aria-label="Top up Roblox Robux">
+          <span class="game-card-media"><img src="images/roblox.jpg" alt="Roblox key art" width="800" height="500" loading="lazy"></span>
           <span class="game-card-body">
             <span class="font-display text-lg">Roblox</span>
             <span class="flex items-baseline justify-between gap-2">
@@ -147,8 +147,8 @@
             <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </span>
         </a>
-        <a class="game-card" id="fortnite" href="top-up.html" aria-label="Top up Fortnite V-Bucks">
-          <span class="game-card-media"><img src="../images/fortnite.jpg" alt="Fortnite key art" width="800" height="500" loading="lazy"><span class="card-badge">New season</span></span>
+        <a class="game-card" id="fortnite" href="pages/top-up.html" aria-label="Top up Fortnite V-Bucks">
+          <span class="game-card-media"><img src="images/fortnite.jpg" alt="Fortnite key art" width="800" height="500" loading="lazy"><span class="card-badge">New season</span></span>
           <span class="game-card-body">
             <span class="font-display text-lg">Fortnite</span>
             <span class="flex items-baseline justify-between gap-2">
@@ -167,9 +167,9 @@
         <div class="relative z-10 max-w-xl">
           <h2 class="text-3xl text-white sm:text-4xl">+20% bonus Diamonds</h2>
           <p class="mt-2 text-lg text-cream/90">Free Fire and Mobile Legends, this weekend only.</p>
-          <a class="btn-orange mt-6" href="top-up.html">Claim the bonus <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn-orange mt-6" href="pages/top-up.html">Claim the bonus <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-        <img src="../images/free-fire.jpg" alt="Free Fire key art" width="800" height="500" loading="lazy" class="promo-art">
+        <img src="images/free-fire.jpg" alt="Free Fire key art" width="800" height="500" loading="lazy" class="promo-art">
       </div>
     </section>
 
@@ -231,7 +231,7 @@
     <section class="bg-electric text-white">
       <div class="container-site flex flex-col items-start justify-between gap-5 py-12 md:flex-row md:items-center">
         <h2 class="text-3xl sm:text-4xl">Ready to refill?</h2>
-        <a class="btn-orange shrink-0 !px-8 !py-3.5 !text-lg" href="games.html">Browse games <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn-orange shrink-0 !px-8 !py-3.5 !text-lg" href="pages/games.html">Browse games <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </section>
   </main>
@@ -253,17 +253,17 @@
       <nav aria-label="Games">
         <h2 class="footer-title">Games</h2>
         <ul class="mt-3 space-y-2">
-          <li><a class="footer-link" href="top-up.html">Free Fire</a></li>
-          <li><a class="footer-link" href="top-up.html">PUBG Mobile</a></li>
-          <li><a class="footer-link" href="top-up.html">Valorant</a></li>
-          <li><a class="footer-link" href="games.html">All 14 games</a></li>
+          <li><a class="footer-link" href="pages/top-up.html">Free Fire</a></li>
+          <li><a class="footer-link" href="pages/top-up.html">PUBG Mobile</a></li>
+          <li><a class="footer-link" href="pages/top-up.html">Valorant</a></li>
+          <li><a class="footer-link" href="pages/games.html">All 14 games</a></li>
         </ul>
       </nav>
       <nav aria-label="Support">
         <h2 class="footer-title">Support</h2>
         <ul class="mt-3 space-y-2">
           <li><a class="footer-link" href="index.html#faq">Help center</a></li>
-          <li><a class="footer-link" href="checkout.html">Track order</a></li>
+          <li><a class="footer-link" href="pages/checkout.html">Track order</a></li>
           <li><a class="footer-link" href="#">Refunds</a></li>
           <li><a class="footer-link" href="#">Contact us</a></li>
         </ul>

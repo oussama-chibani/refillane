@@ -6,6 +6,7 @@
 
 /* Tell Tailwind which files use utility classes */
 @source "../pages/*.html";
+@source "../index.html";
 
 /* Design tokens: cream, electric blue, dark navy, orange */
 @theme {
