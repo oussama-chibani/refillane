@@ -1,36 +1,17 @@
 # REFILLANE
 
-A gaming top-up storefront: browse 14 games, pick a package, enter a player ID, and check out. Built with HTML5, CSS3 and Tailwind CSS v4.
+Gaming top-up store. 24 games and gift cards.
 
-## Run it
+Open `index.html` in a browser. No build step.
 
-Open `index.html` in a browser.
+- `index.html` — home
+- `pages/games.html` — catalog with search, filters and sorting
+- `pages/top-up.html` — game, Player ID and package selection
+- `pages/cart.html` — cart with quantities and totals
+- `pages/checkout.html` — checkout and order confirmation
+- `css/style.css` — all styles
+- `js/data.js` — the 24-game catalog and packages
+- `js/app.js` — cart, filtering, top-up, checkout
+- `js/hero.js` — the refill animation on the home page
 
-## Structure
-
-```
-refillane/
-  index.html       store home
-  pages/
-    games.html     catalog of 14 games
-    top-up.html    Valorant top-up
-    cart.html      shopping cart
-    checkout.html  checkout
-  css/
-    input.css      Tailwind v4 source (tokens + components)
-    style.css      compiled stylesheet
-  images/          game key art (see IMAGE_SOURCES.md)
-  README.md
-  IMAGE_SOURCES.md
-```
-
-## Styles
-
-`css/input.css` is the readable Tailwind CSS v4 source. `css/style.css` is the compiled stylesheet the pages link to. To rebuild after editing:
-
-```bash
-npm install tailwindcss@4 @tailwindcss/cli@4
-npx @tailwindcss/cli@4 -i css/input.css -o css/style.css
-```
-
-Fonts (Russo One, Chakra Petch) load from Google Fonts, with system fallbacks when offline.
+Built with HTML, CSS and JavaScript. Font: Manrope.
