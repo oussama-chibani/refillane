@@ -1,289 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>REFILLANE | Gaming Top-Up Store</title>
-  <meta name="description" content="REFILLANE - instant top-ups for 14 games. Diamonds, UC, VP and V-Bucks to your player ID in minutes.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&amp;family=Russo+One&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaming Top-Up Store | REFILLANE</title>
+<meta name="description" content="REFILLANE — game top-ups for 24 games. Pick a game, enter your Player ID, check out.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="bg-electric text-white">
-    <p class="container-site py-2 text-center text-sm font-semibold">Winter Sale &mdash; up to 20% bonus currency</p>
+<header><div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="REFILLANE home">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#191305" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19V5h5a4.2 4.2 0 0 1 0 8.4H7"/><path d="M11.5 13.4 17 19"/></svg></span>
+      REFIL<span>LANE</span></a>
+    <nav class="main"><a href="index.html" class=on>Home</a><a href="pages/games.html">Games</a><a href="pages/top-up.html">Top-up</a><a href="pages/cart.html">Cart</a></nav>
+    <div class="bar-right">
+      <a class="cart-btn" href="pages/cart.html">Cart <span class="cart-count">0</span></a>
+      <button class="menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </div></header>
+<main>
+
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <h1>Top up.<br>Keep <em>playing.</em></h1>
+    <p class="lede">Diamonds, UC, V-Bucks, Robux and more for 24 games. The price is on the card, before you reach the cart.</p>
+    <form class="search" id="heroSearch">
+      <input id="heroQuery" type="search" placeholder="Search your game" aria-label="Search your game">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <div class="hero-points">
+      <span><b>24</b> games</span><span><b>Player ID</b> only</span><span><b>Prices</b> up front</span>
+    </div>
   </div>
-  <header class="sticky top-0 z-50 bg-navy-deep/95 shadow-lg backdrop-blur">
-    <div class="container-site flex flex-wrap items-center gap-x-4 gap-y-2 py-3">
-      <a href="index.html" class="flex items-center gap-2.5 text-cream no-underline" aria-label="REFILLANE home">
-        <span class="grid h-11 w-11 place-items-center rounded-xl bg-flame font-display text-xl text-navy-deep" aria-hidden="true">R</span>
-        <span class="font-display text-xl tracking-wide">REFILL<span class="text-flame">ANE</span></span>
-      </a>
-      <nav class="order-3 flex w-full flex-wrap gap-1 sm:order-2 sm:w-auto sm:flex-1 sm:justify-center" aria-label="Main navigation">
-        <a class="nav-link" href="index.html" aria-current="page">Home</a>
-        <a class="nav-link" href="pages/games.html">Games</a>
-        <a class="nav-link" href="pages/top-up.html">Top-Up</a>
-        <a class="nav-link" href="index.html#faq">Support</a>
-      </nav>
-      <a href="pages/cart.html" class="btn-orange order-2 ml-auto !min-h-11 !px-4 !py-2 sm:order-3 sm:ml-0" aria-label="Shopping cart, 2 items">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg> Cart <span class="badge-count">2</span>
-      </a>
+  <div class="hero-visual" aria-label="A Free Fire top-up landing on a player account">
+    <div class="fan">
+      <img class="fan-card fc1" src="images/pubg-mobile.jpg" alt="">
+      <img class="fan-card fc2" src="images/valorant.jpg" alt="">
+      <img class="fan-card fc3" src="images/free-fire.jpg" alt="Free Fire">
     </div>
-  </header>
-  <main id="main">
-    <section class="relative overflow-hidden bg-navy-deep text-white">
-      <img src="images/hero.jpg" alt="Fortnite characters in front of a giant Fortnite sign" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover object-right opacity-80">
-      <div class="absolute inset-0 bg-gradient-to-r from-navy-deep via-navy-deep/85 to-navy-deep/25" aria-hidden="true"></div>
-      <div class="container-site relative py-16 sm:py-24">
-        <h1 class="max-w-2xl text-4xl leading-tight sm:text-6xl">Refill your game.<br>Back in the match <span class="text-flame">in minutes.</span></h1>
-        <p class="mt-4 max-w-xl text-lg text-cream/90">Top up 14 games with just your player ID.</p>
-        <div class="mt-7"><form action="pages/games.html" method="get" class="flex max-w-xl flex-col gap-3 sm:flex-row" role="search">
-          <label class="sr-only" for="hero-search">Search games</label>
-          <span class="search-field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-            <input id="hero-search" name="q" type="search" placeholder="Search a game, e.g. Valorant">
-          </span>
-          <button class="btn-orange" type="submit">Find my game</button>
-        </form></div>
-        <ul class="mt-5 flex flex-wrap gap-2" aria-label="Popular games">
-          <li><a class="quick-chip" href="pages/top-up.html">Free Fire</a></li>
-          <li><a class="quick-chip" href="pages/top-up.html">PUBG Mobile</a></li>
-          <li><a class="quick-chip" href="pages/top-up.html">Valorant</a></li>
-          <li><a class="quick-chip" href="pages/top-up.html">Fortnite</a></li>
-        </ul>
+    <div class="refill-card">
+      <div class="refill-top">
+        <div><p class="refill-game">Free Fire</p><p class="refill-id">Player ID 512345678</p></div>
+        <span class="delivered" id="deliveredChip">Delivered</span>
       </div>
-    </section>
-
-    <section class="container-site py-10" aria-label="Why REFILLANE">
-      <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <li class="trust-card"><span class="trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span><strong class="block">Instant delivery</strong><span class="opacity-80">In minutes, 24/7.</span></span></li>
-        <li class="trust-card"><span class="trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4"/></svg></span><span><strong class="block">Secure checkout</strong><span class="opacity-80">Encrypted, buyer protected.</span></span></li>
-        <li class="trust-card"><span class="trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="2" y="13" width="4" height="7" rx="2"/><rect x="18" y="13" width="4" height="7" rx="2"/><path d="M20 20a3 3 0 0 1-3 2h-3"/></svg></span><span><strong class="block">24/7 support</strong><span class="opacity-80">Live chat, real people.</span></span></li>
-        <li class="trust-card"><span class="trust-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20z"/></svg></span><span><strong class="block">120+ regions</strong><span class="opacity-80">Matched to your server.</span></span></li>
-      </ul>
-    </section>
-    <section class="section-pad !pt-2">
-      <div class="container-site">
-        <div class="flex flex-wrap items-end justify-between gap-4">
-          <h2 class="section-title">Popular games</h2>
-          <a class="btn-ghost" href="pages/games.html">All 14 games <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-        <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        <a class="game-card" id="free-fire" href="pages/top-up.html" aria-label="Top up Free Fire Diamonds">
-          <span class="game-card-media"><img src="images/free-fire.jpg" alt="Free Fire key art" width="800" height="500" loading="lazy"><span class="card-badge">+20% bonus</span></span>
-          <span class="game-card-body">
-            <span class="font-display text-lg">Free Fire</span>
-            <span class="flex items-baseline justify-between gap-2">
-              <span class="font-semibold text-slate-ink">Diamonds</span>
-              <span class="price">from $0.99</span>
-            </span>
-            <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </span>
-        </a>
-        <a class="game-card" id="pubg-mobile" href="pages/top-up.html" aria-label="Top up PUBG Mobile UC">
-          <span class="game-card-media"><img src="images/pubg-mobile.jpg" alt="PUBG Mobile key art" width="800" height="500" loading="lazy"></span>
-          <span class="game-card-body">
-            <span class="font-display text-lg">PUBG Mobile</span>
-            <span class="flex items-baseline justify-between gap-2">
-              <span class="font-semibold text-slate-ink">UC</span>
-              <span class="price">from $0.99</span>
-            </span>
-            <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </span>
-        </a>
-        <a class="game-card" id="mobile-legends" href="pages/top-up.html" aria-label="Top up Mobile Legends Diamonds">
-          <span class="game-card-media"><img src="images/mobile-legends.jpg" alt="Mobile Legends key art" width="800" height="500" loading="lazy"></span>
-          <span class="game-card-body">
-            <span class="font-display text-lg">Mobile Legends</span>
-            <span class="flex items-baseline justify-between gap-2">
-              <span class="font-semibold text-slate-ink">Diamonds</span>
-              <span class="price">from $0.99</span>
-            </span>
-            <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </span>
-        </a>
-        <a class="game-card" id="genshin-impact" href="pages/top-up.html" aria-label="Top up Genshin Impact Genesis Crystals">
-          <span class="game-card-media"><img src="images/genshin-impact.jpg" alt="Genshin Impact key art" width="800" height="500" loading="lazy"></span>
-          <span class="game-card-body">
-            <span class="font-display text-lg">Genshin Impact</span>
-            <span class="flex items-baseline justify-between gap-2">
-              <span class="font-semibold text-slate-ink">Genesis Crystals</span>
-              <span class="price">from $0.99</span>
-            </span>
-            <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </span>
-        </a>
-        <a class="game-card" id="valorant" href="pages/top-up.html" aria-label="Top up Valorant VP">
-          <span class="game-card-media"><img src="images/valorant.jpg" alt="Valorant key art" width="800" height="500" loading="lazy"><span class="card-badge">Hot</span></span>
-          <span class="game-card-body">
-            <span class="font-display text-lg">Valorant</span>
-            <span class="flex items-baseline justify-between gap-2">
-              <span class="font-semibold text-slate-ink">VP</span>
-              <span class="price">from $4.99</span>
-            </span>
-            <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </span>
-        </a>
-        <a class="game-card" id="league-of-legends" href="pages/top-up.html" aria-label="Top up League of Legends RP">
-          <span class="game-card-media"><img src="images/league-of-legends.jpg" alt="League of Legends key art" width="800" height="500" loading="lazy"></span>
-          <span class="game-card-body">
-            <span class="font-display text-lg">League of Legends</span>
-            <span class="flex items-baseline justify-between gap-2">
-              <span class="font-semibold text-slate-ink">RP</span>
-              <span class="price">from $4.99</span>
-            </span>
-            <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </span>
-        </a>
-        <a class="game-card" id="roblox" href="pages/top-up.html" aria-label="Top up Roblox Robux">
-          <span class="game-card-media"><img src="images/roblox.jpg" alt="Roblox key art" width="800" height="500" loading="lazy"></span>
-          <span class="game-card-body">
-            <span class="font-display text-lg">Roblox</span>
-            <span class="flex items-baseline justify-between gap-2">
-              <span class="font-semibold text-slate-ink">Robux</span>
-              <span class="price">from $4.99</span>
-            </span>
-            <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </span>
-        </a>
-        <a class="game-card" id="fortnite" href="pages/top-up.html" aria-label="Top up Fortnite V-Bucks">
-          <span class="game-card-media"><img src="images/fortnite.jpg" alt="Fortnite key art" width="800" height="500" loading="lazy"><span class="card-badge">New season</span></span>
-          <span class="game-card-body">
-            <span class="font-display text-lg">Fortnite</span>
-            <span class="flex items-baseline justify-between gap-2">
-              <span class="font-semibold text-slate-ink">V-Bucks</span>
-              <span class="price">from $7.99</span>
-            </span>
-            <span class="btn-primary w-full">Top up <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </span>
-        </a>
-        </div>
-      </div>
-    </section>
-
-    <section id="deals" class="container-site pb-16">
-      <div class="promo-banner">
-        <div class="relative z-10 max-w-xl">
-          <h2 class="text-3xl text-white sm:text-4xl">+20% bonus Diamonds</h2>
-          <p class="mt-2 text-lg text-cream/90">Free Fire and Mobile Legends, this weekend only.</p>
-          <a class="btn-orange mt-6" href="pages/top-up.html">Claim the bonus <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-        <img src="images/free-fire.jpg" alt="Free Fire key art" width="800" height="500" loading="lazy" class="promo-art">
-      </div>
-    </section>
-
-    <section class="bg-navy py-14 text-cream sm:py-16">
-      <div class="container-site">
-        <h2 class="section-title text-white">How it works</h2>
-        <ol class="mt-8 grid gap-6 md:grid-cols-3">
-          <li class="step-card">
-            <span class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><path d="M17.3 5H6.7a4.7 4.7 0 0 0-4.6 5.6l.9 5A3 3 0 0 0 7.6 18l1.7-2h5.4l1.7 2a3 3 0 0 0 4.6-2.4l.9-5A4.7 4.7 0 0 0 17.3 5z"/></svg></span>
-            <h3 class="mt-4 text-xl text-white">1. Choose your game</h3>
-            <p class="mt-1 text-cream/85">Pick a game and region.</p>
-          </li>
-          <li class="step-card">
-            <span class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5 17c.6-1.6 1.7-2.4 3-2.4s2.4.8 3 2.4M14 9h5M14 13h5"/></svg></span>
-            <h3 class="mt-4 text-xl text-white">2. Enter your player ID</h3>
-            <p class="mt-1 text-cream/85">No password needed.</p>
-          </li>
-          <li class="step-card">
-            <span class="step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>
-            <h3 class="mt-4 text-xl text-white">3. Pay and play</h3>
-            <p class="mt-1 text-cream/85">Currency arrives in minutes.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section-pad">
-      <div class="container-site">
-        <div class="panel flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-          <div>
-            <h2 class="text-2xl">Pay your way</h2>
-            <p class="mt-1 text-slate-ink">Global, Europe, MENA, Southeast Asia and more.</p>
-          </div>
-          <ul class="flex flex-wrap gap-2.5" aria-label="Accepted payment methods"><li class="pay-badge">VISA</li><li class="pay-badge">Mastercard</li><li class="pay-badge">PayPal</li><li class="pay-badge">Apple Pay</li><li class="pay-badge">Google Pay</li><li class="pay-badge">Bank transfer</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq" class="bg-cream-soft py-14 sm:py-16">
-      <div class="container-site grid gap-8 lg:grid-cols-3">
-        <h2 class="section-title">Questions</h2>
-        <div class="space-y-4 lg:col-span-2">
-          <details class="faq-item">
-            <summary>How fast is delivery?</summary>
-            <p>1 to 5 minutes after payment, with a receipt by email.</p>
-          </details>
-          <details class="faq-item">
-            <summary>What do I need?</summary>
-            <p>Your player ID and region. Never your password.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Wrong player ID?</summary>
-            <p>Contact support within 24 hours. We move it or refund you.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="bg-electric text-white">
-      <div class="container-site flex flex-col items-start justify-between gap-5 py-12 md:flex-row md:items-center">
-        <h2 class="text-3xl sm:text-4xl">Ready to refill?</h2>
-        <a class="btn-orange shrink-0 !px-8 !py-3.5 !text-lg" href="pages/games.html">Browse games <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </section>
-  </main>
-  <footer class="bg-navy-deep text-cream">
-    <div class="container-site grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-5">
-      <div class="lg:col-span-2">
-        <a href="index.html" class="flex items-center gap-2.5 text-cream no-underline" aria-label="REFILLANE home">
-          <span class="grid h-11 w-11 place-items-center rounded-xl bg-flame font-display text-xl text-navy-deep" aria-hidden="true">R</span>
-          <span class="font-display text-xl tracking-wide">REFILL<span class="text-flame">ANE</span></span>
-        </a>
-        <p class="mt-3 max-w-xs text-cream/80">Game currency, delivered to your player ID in minutes.</p>
-        <ul class="mt-4 flex gap-2" aria-label="REFILLANE on social media">
-          <li><a class="social-link" href="#" aria-label="REFILLANE on X"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a></li>
-          <li><a class="social-link" href="#" aria-label="REFILLANE on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></li>
-          <li><a class="social-link" href="#" aria-label="REFILLANE on YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg></a></li>
-          <li><a class="social-link" href="#" aria-label="REFILLANE on Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5c2.7-1 5.3-1 8 0l2 12c-1.7 1-3.4 1.6-5 1.8L12 17l-1 1.8C9.4 18.6 7.7 18 6 17L8 5z"/><circle cx="9" cy="12" r=".8" fill="currentColor"/><circle cx="15" cy="12" r=".8" fill="currentColor"/></svg></a></li>
-        </ul>
-      </div>
-      <nav aria-label="Games">
-        <h2 class="footer-title">Games</h2>
-        <ul class="mt-3 space-y-2">
-          <li><a class="footer-link" href="pages/top-up.html">Free Fire</a></li>
-          <li><a class="footer-link" href="pages/top-up.html">PUBG Mobile</a></li>
-          <li><a class="footer-link" href="pages/top-up.html">Valorant</a></li>
-          <li><a class="footer-link" href="pages/games.html">All 14 games</a></li>
-        </ul>
-      </nav>
-      <nav aria-label="Support">
-        <h2 class="footer-title">Support</h2>
-        <ul class="mt-3 space-y-2">
-          <li><a class="footer-link" href="index.html#faq">Help center</a></li>
-          <li><a class="footer-link" href="pages/checkout.html">Track order</a></li>
-          <li><a class="footer-link" href="#">Refunds</a></li>
-          <li><a class="footer-link" href="#">Contact us</a></li>
-        </ul>
-      </nav>
-      <nav aria-label="Legal">
-        <h2 class="footer-title">Legal</h2>
-        <ul class="mt-3 space-y-2">
-          <li><a class="footer-link" href="#">Terms</a></li>
-          <li><a class="footer-link" href="#">Privacy</a></li>
-          <li><a class="footer-link" href="#">Cookies</a></li>
-          <li><a class="footer-link" href="#">AML policy</a></li>
-        </ul>
-      </nav>
+      <p class="refill-amount"><span id="diamondCount">0</span> <small>Diamonds</small></p>
+      <div class="refill-bar"><span id="refillFill"></span></div>
+      <div class="refill-foot"><span>1,060 package</span><b>$9.99</b></div>
     </div>
-    <div class="border-t border-white/10">
-      <div class="container-site flex flex-col gap-4 py-6 md:flex-row md:items-center md:justify-between">
-        <ul class="flex flex-wrap gap-2" aria-label="Accepted payment methods"><li class="pay-badge">VISA</li><li class="pay-badge">Mastercard</li><li class="pay-badge">PayPal</li><li class="pay-badge">Apple Pay</li><li class="pay-badge">Google Pay</li><li class="pay-badge">Bank transfer</li></ul>
-        <p class="text-sm text-cream/65">&copy; 2026 REFILLANE. All rights reserved.</p>
-      </div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="sec-head">
+    <div><h2>Popular right now</h2><p>The games players top up most.</p></div>
+    <div class="chips">
+  <button class="chip on" data-cat="all">All</button>
+  <button class="chip" data-cat="mobile">Mobile</button>
+  <button class="chip" data-cat="pc">PC</button>
+  <button class="chip" data-cat="console">Console</button>
+  <button class="chip" data-cat="cards">Gift cards</button>
+</div>
+  </div>
+  <div class="grid" id="gameGrid" data-limit="8"></div>
+  <div class="more-row"><a class="btn ghost" href="pages/games.html">See all 24 games</a></div>
+</div></section>
+
+<section class="block" id="how" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><div><h2>How it works</h2><p>Three steps, no account needed.</p></div></div>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>Pick your game</h3><p>Choose from 24 games and gift cards, then pick a package.</p></div>
+    <div class="step"><div class="n">2</div><h3>Enter your Player ID</h3><p>That is all we need. Check the ID twice, top-ups cannot move between accounts.</p></div>
+    <div class="step"><div class="n">3</div><h3>Check out</h3><p>Pay by card or wallet. Your currency lands on the account you entered.</p></div>
+  </div>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+    <div class="foot-grid">
+      <div><a class="logo" href="index.html" aria-label="REFILLANE home">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#191305" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19V5h5a4.2 4.2 0 0 1 0 8.4H7"/><path d="M11.5 13.4 17 19"/></svg></span>
+      REFIL<span>LANE</span></a><p>Game top-ups with the price shown before you pay. Pick a game, enter your Player ID, done.</p></div>
+      <div><h4>Store</h4><ul>
+        <li><a href="pages/games.html">All games</a></li>
+        <li><a href="pages/top-up.html">Top-up</a></li>
+        <li><a href="pages/cart.html">Cart</a></li>
+        <li><a href="pages/checkout.html">Checkout</a></li></ul></div>
+      <div><h4>Popular</h4><ul>
+        <li><a href="pages/top-up.html?game=free-fire">Free Fire</a></li>
+        <li><a href="pages/top-up.html?game=pubg-mobile">PUBG Mobile</a></li>
+        <li><a href="pages/top-up.html?game=valorant">Valorant</a></li>
+        <li><a href="pages/top-up.html?game=roblox">Roblox</a></li></ul></div>
+      <div><h4>Help</h4><ul>
+        <li><a href="index.html#how">How it works</a></li>
+        <li><a href="pages/games.html">Find your game</a></li>
+        <li><a href="pages/cart.html">Your cart</a></li></ul></div>
     </div>
-  </footer>
+    <div class="foot-base"><span>© 2027 REFILLANE</span><span>24 games · Prices in USD</span></div>
+  </div></footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/hero.js"></script>
 </body>
 </html>
